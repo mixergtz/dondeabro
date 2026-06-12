@@ -4,8 +4,8 @@ Location intelligence self-serve para elegir dónde abrir un negocio (Valle de A
 La especificación completa vive en PLAN.md — leerla antes de cualquier cambio estructural.
 
 ## Estado actual
-- Fase: 0 (andamiaje)  ← actualizar al cerrar cada fase
-- Pendientes conocidos: —
+- Fase: 0 (andamiaje) ✅ COMPLETADA
+- Pendientes conocidos: generar `uv.lock` commiteable una vez que el equipo tenga uv instalado (`cd apps/api && uv lock`)
 
 ## Comandos
 - `make dev`            # levanta DB + API + web

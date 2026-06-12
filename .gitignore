@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+uv.lock
+
+# Node
+node_modules/
+.nuxt/
+.output/
+.nitro/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Data (large / generated)
+data/
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+*.pmtiles
+*.mbtiles
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
