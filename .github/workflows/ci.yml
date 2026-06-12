@@ -36,12 +36,12 @@ jobs:
       - uses: astral-sh/setup-uv@v3
         with:
           version: "latest"
-      - name: Install dev tools
-        run: uv pip install --system pytest ruff
+      - name: Install dependencies
+        run: uv sync --group dev --no-install-project
       - name: Lint
-        run: ruff check .
+        run: uv run ruff check .
       - name: Test
-        run: pytest -v
+        run: uv run pytest -v
 
   web:
     name: Web — test
